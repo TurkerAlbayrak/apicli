@@ -1,0 +1,23 @@
+{
+  "name": "apicli",
+  "version": "1.0.0",
+  "description": "Professional API testing CLI with APICHECK diagnostic reports",
+  "type": "module",
+  "bin": {
+    "apicli": "./bin/apicli.js",
+    "apicheck": "./bin/apicli.js"
+  },
+  "scripts": {
+    "start": "node bin/apicli.js",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": ["api", "cli", "http", "testing", "rest"],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "chalk": "^5.4.1",
+    "commander": "^13.1.0"
+  }
+}
